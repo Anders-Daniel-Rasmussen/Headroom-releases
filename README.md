@@ -24,6 +24,7 @@ It does not guess from a table of "best settings". Every result comes from measu
 - **Stutters are shown, not hidden.** A lap map shows where on the track the frame rate dips and where stutters happen.
 - **What it costs.** A table of what each graphics setting costs in CPU time, GPU time and 1 % lows, built up from all your tests.
 - **Learns from your own PC.** History from earlier tests guides the order of the next ones, and Headroom notices when your hardware or drivers change.
+- **Spoken explanations.** A small speaker button beside each heading: press it and a voice explains in a few words what that part does.
 - **Safe by design.** Your settings file is backed up before anything changes, you choose what to apply at the end, and everything can be undone.
 - **Screens and VR.** Single screen, triples and OpenXR VR.
 
