@@ -70,6 +70,8 @@ Headroom opens in its own window and walks you through *Check your machine*. Eve
 
 If **Permission to measure** is red, press *Grant access*, answer *Yes*, then sign out of Windows and in again. Windows only lets administrators and members of *Performance Log Users* read frame times, and PresentMon cannot measure without it. The button adds your user to that group and changes nothing else; uninstalling removes it again.
 
+**What this permission is, and is not.** *Performance Log Users* is a standard Windows group made for programs that measure performance. Being a member lets your user read frame-time data on this PC, nothing more. It does not make you an administrator, does not give access to your files, passwords, camera, microphone or the internet, and does not change iRacing, Windows or your antivirus. It applies to your user on this one PC and takes effect after you sign out and in again.
+
 Press *Run test measurement*. Headroom opens a small test window and measures it, so you know the whole chain works before you spend time on a real test.
 
 ## Running a test

@@ -56,6 +56,8 @@ Headroom åbner i sit eget vindue og fører dig gennem *Check your machine*. Alt
 
 Er **Permission to measure** rød, så tryk *Grant access*, svar *Ja*, og log ud af Windows og ind igen. Windows lader kun administratorer og medlemmer af gruppen *Performance Log Users* læse billedtider, og uden det kan PresentMon ikke måle. Knappen tilføjer din bruger til den gruppe og ændrer intet andet. Afinstallationen fjerner den igen.
 
+**Hvad tilladelsen er, og hvad den ikke er.** *Performance Log Users* er en standardgruppe i Windows, lavet til programmer, der måler ydelse. Som medlem må din bruger læse billedfrekvens-data på denne pc, ikke mere. Den gør dig ikke til administrator, giver ikke adgang til dine filer, adgangskoder, kamera, mikrofon eller internet, og ændrer ikke iRacing, Windows eller dit antivirus. Den gælder din bruger på den ene pc og virker først, når du har logget ud og ind igen.
+
 Tryk *Run test measurement*. Headroom åbner et lille testvindue og måler på det, så du ved, at hele kæden virker, før du bruger tid på en rigtig test.
 
 ## Sådan kører du en test
