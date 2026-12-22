@@ -16,7 +16,7 @@ Programmet gætter ikke ud fra en tabel med "de bedste indstillinger". Alt komme
 - **Ens tests hver gang.** Samme bil, bane og vejr. Kør live, eller lad Headroom starte et replay for dig.
 - **Skruer op, ikke kun ned.** Målet er en CPU- og GPU-belastning, du selv vælger (fx omkring 90 %), så uudnyttet kraft bruges på pænere grafik.
 - **Dine prioriteter.** *What matters most?* Én prik i en trekant (Smoothness, Awareness, Detail) bestemmer, hvad Headroom beskytter, og hvad den må give køb på.
-- **Talte forklaringer.** En lille højttalerknap ved hver overskrift: tryk, så forklarer en stemme med få ord, hvad den del gør (forklaringerne er på engelsk).
+- **Talte forklaringer.** En lille højttalerknap ved hver overskrift: tryk, så forklarer en stemme med få ord, hvad den del gør, også for tallene over banekortet (forklaringerne er på engelsk).
 - **Hak bliver vist, ikke skjult.** Et banekort viser, hvor på runden billedhastigheden dykker, og hvor der er hak.
 - **What it costs.** En tabel over, hvad hver indstilling koster i CPU-tid, GPU-tid og 1 % low, bygget op af alle dine tests.
 - **Lærer af din egen pc.** Tidligere tests styrer rækkefølgen af de næste, og Headroom opdager, når din hardware eller dine drivere ændrer sig.
