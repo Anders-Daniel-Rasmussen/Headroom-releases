@@ -20,7 +20,7 @@ It does not guess from a table of "best settings". Every result comes from measu
 - **Measures, does not guess.** Frame times from PresentMon, with the run-to-run noise measured so small differences are not mistaken for real ones.
 - **Repeatable tests.** Same car, same track, same weather, every time. Run live, or from a replay that Headroom starts for you.
 - **Turns settings up as well as down.** Aims for a CPU and GPU load you choose (for example around 90 %), so spare power is spent on better looks instead of being left unused.
-- **Your priorities.** One dot in a triangle (Smoothness, Awareness, Detail) decides what a good result means for you.
+- **Your priorities.** *What matters most?* One dot in a triangle (Smoothness, Awareness, Detail) decides what Headroom protects and what it may trade away.
 - **Stutters are shown, not hidden.** A lap map shows where on the track the frame rate dips and where stutters happen.
 - **What it costs.** A table of what each graphics setting costs in CPU time, GPU time and 1 % lows, built up from all your tests.
 - **Learns from your own PC.** History from earlier tests guides the order of the next ones, and Headroom notices when your hardware or drivers change.
@@ -29,7 +29,7 @@ It does not guess from a table of "best settings". Every result comes from measu
 
 ## How it works
 
-1. **Set up** – choose how you drive, what to aim for and how thorough the test should be.
+1. **Set up** – choose how you drive, how many laps each measurement lasts (1, 2 or 3), what matters most to you and how thorough the test should be.
 2. **Measure** – Headroom runs the laps and changes one setting at a time.
 3. **Choose what to apply** – it recommends a set of changes and shows what each one gives and costs.
 4. **Results** – apply the changes you want. Your original settings stay backed up.
@@ -74,7 +74,7 @@ Press *Run test measurement*. Headroom opens a small test window and measures it
 
 ## Running a test
 
-- Pick your goal in the triangle and how thorough the test should be.
+- Pick what matters most in the triangle, the length of each measurement (1, 2 or 3 laps) and how thorough the test should be.
 - Choose how to measure: drive every test yourself, start the replay yourself, or let Headroom start the replay (automatic).
 - Use the same car, track, weather and start position every time.
 - When the voice says it is finished, leave the session. Headroom restores your settings and shows the results.

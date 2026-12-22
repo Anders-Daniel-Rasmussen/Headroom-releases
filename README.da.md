@@ -15,7 +15,7 @@ Programmet gætter ikke ud fra en tabel med "de bedste indstillinger". Alt komme
 - **Måler i stedet for at gætte.** Billedtider fra PresentMon, og støjen mellem to kørsler måles, så små forskelle ikke tages for rigtige.
 - **Ens tests hver gang.** Samme bil, bane og vejr. Kør live, eller lad Headroom starte et replay for dig.
 - **Skruer op, ikke kun ned.** Målet er en CPU- og GPU-belastning, du selv vælger (fx omkring 90 %), så uudnyttet kraft bruges på pænere grafik.
-- **Dine prioriteter.** Én prik i en trekant (Smoothness, Awareness, Detail) bestemmer, hvad et godt resultat er for dig.
+- **Dine prioriteter.** *What matters most?* Én prik i en trekant (Smoothness, Awareness, Detail) bestemmer, hvad Headroom beskytter, og hvad den må give køb på.
 - **Hak bliver vist, ikke skjult.** Et banekort viser, hvor på runden billedhastigheden dykker, og hvor der er hak.
 - **What it costs.** En tabel over, hvad hver indstilling koster i CPU-tid, GPU-tid og 1 % low, bygget op af alle dine tests.
 - **Lærer af din egen pc.** Tidligere tests styrer rækkefølgen af de næste, og Headroom opdager, når din hardware eller dine drivere ændrer sig.
@@ -24,7 +24,7 @@ Programmet gætter ikke ud fra en tabel med "de bedste indstillinger". Alt komme
 
 ## Sådan virker det
 
-1. **Set up** – vælg, hvordan du kører, hvad du sigter efter, og hvor grundig testen skal være.
+1. **Set up** – vælg, hvordan du kører, hvor mange omgange hver måling varer (1, 2 eller 3), hvad der er vigtigst for dig, og hvor grundig testen skal være.
 2. **Measure** – Headroom kører runderne og ændrer én indstilling ad gangen.
 3. **Choose what to apply** – du får et forslag til ændringer og ser, hvad hver giver og koster.
 4. **Results** – anvend de ændringer, du vil have. Dine oprindelige indstillinger ligger stadig i sikkerhedskopi.
@@ -60,7 +60,7 @@ Tryk *Run test measurement*. Headroom åbner et lille testvindue og måler på d
 
 ## Sådan kører du en test
 
-- Vælg dit mål i trekanten og hvor grundig testen skal være.
+- Vælg, hvad der er vigtigst, i trekanten, hvor lang hver måling er (1, 2 eller 3 omgange), og hvor grundig testen skal være.
 - Vælg måden at måle på: kør hver test selv, start replayet selv, eller lad Headroom starte replayet (automatisk).
 - Brug samme bil, bane, vejr og startplads hver gang.
 - Når stemmen siger, at den er færdig, forlader du løbet. Headroom lægger dine indstillinger tilbage og viser resultatet.
