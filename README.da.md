@@ -17,6 +17,7 @@ Programmet gætter ikke ud fra en tabel med "de bedste indstillinger". Alt komme
 - **Skruer op, ikke kun ned.** Målet er en CPU- og GPU-belastning, du selv vælger (fx omkring 90 %), så uudnyttet kraft bruges på pænere grafik.
 - **Dine prioriteter.** *What matters most?* Én prik i en trekant (Smoothness, Awareness, Detail) bestemmer, hvad Headroom beskytter, og hvad den må give køb på.
 - **Live grafer under målingen.** Hvor dine billeder lander, og hvor lang tid CPU og GPU bruger pr. billede, tegnet live mod dit udgangspunkt. Banekortet og graferne er på samme skærm, og du klikker på en af dem for at gøre den stor.
+- **Tre måder at vælge på.** Efter målingerne vælger du, hvad der skal ændres, som Quick pick (Safe, Balanced eller Max smooth), Guided (ét ja eller nej ad gangen) eller hele listen. Graferne følger dit valg, og Headroom husker det.
 - **Talte forklaringer.** En lille højttalerknap ved hver overskrift: tryk, så forklarer en stemme med få ord, hvad den del gør, også for tallene over banekortet (forklaringerne er på engelsk).
 - **Hak bliver vist, ikke skjult.** Et banekort viser, hvor på runden billedhastigheden dykker, og hvor der er hak.
 - **What it costs.** En tabel over, hvad hver indstilling koster i CPU-tid, GPU-tid og 1 % low, bygget op af alle dine tests.
