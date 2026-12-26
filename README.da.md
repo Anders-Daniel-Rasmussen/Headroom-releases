@@ -28,7 +28,9 @@ Programmet gætter ikke ud fra en tabel med "de bedste indstillinger". Alt komme
 1. **Set up** – vælg, hvordan du kører, hvor mange omgange hver måling varer (1, 2 eller 3), hvad der er vigtigst for dig, og hvor grundig testen skal være.
 2. **Measure** – Headroom kører runderne og ændrer én indstilling ad gangen.
 3. **Choose what to apply** – du får et forslag til ændringer og ser, hvad hver giver og koster.
-4. **Results** – anvend de ændringer, du vil have. Dine oprindelige indstillinger ligger stadig i sikkerhedskopi.
+4. **What Headroom found** – det målte resultat med en farve (grøn: målet er nået, gul: tæt på, rød: under halvdelen af din skærmfrekvens). Sæt flueben ved de ændringer, du vil have, og anvend dem. Dine oprindelige indstillinger ligger stadig i sikkerhedskopi.
+5. **Check by driving** – kør én runde med dine oprindelige indstillinger og én med Headrooms, så du selv kan mærke forskellen. Headroom ser selv, når du sidder i bilen.
+6. **Final report** – den færdige før-og-efter. Behold Headrooms indstillinger, eller gå tilbage til dine egne.
 
 <p align="center"><img src="docs/images/measuring.png" alt="Måling: live tal og kort over, hvor billedhastigheden dykker" width="900"><br><sub>Under målingen: live tal, planen og et kort over, hvor på runden billedhastigheden dykker. (Eksempeldata.)</sub></p>
 
@@ -68,6 +70,9 @@ Tryk *Run test measurement*. Headroom åbner et lille testvindue og måler på d
 - Brug samme bil, bane, vejr og startplads hver gang.
 - Når stemmen siger, at den er færdig, forlader du løbet. Headroom lægger dine indstillinger tilbage og viser resultatet.
 - For hver anbefalet ændring vælger du at beholde den eller skrue den ned. Headroom måler derefter kombinationen.
+- *Thorough* er maksimum: alle indstillinger i din iRacing-fil, som Headroom kender, og op til 60 minutters finjustering.
+- Hvert trin i menuen har en højttalerknap, der forklarer trinnet med en kort indtalt besked (lydene hentes første gang, du bruger dem).
+- Headroom skal bruge en nyere Intel PresentMon (version 2 eller nyere). Er din for gammel, stopper Headroom testen, siger det, og lader dig fortsætte, når du har opdateret PresentMon.
 
 Efter en test ligger der en HTML-rapport med grafer og en fil, `FOR-CLAUDE.md`, i resultatmappen (`Dokumenter\Headroom\sessions`). Træk filen ind i en samtale med Claude eller en anden assistent, hvis du vil have hjælp til at læse tallene.
 

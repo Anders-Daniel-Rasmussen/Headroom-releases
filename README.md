@@ -33,7 +33,9 @@ It does not guess from a table of "best settings". Every result comes from measu
 1. **Set up** – choose how you drive, how many laps each measurement lasts (1, 2 or 3), what matters most to you and how thorough the test should be.
 2. **Measure** – Headroom runs the laps and changes one setting at a time.
 3. **Choose what to apply** – it recommends a set of changes and shows what each one gives and costs.
-4. **Results** – apply the changes you want. Your original settings stay backed up.
+4. **What Headroom found** – the measured result, with a colour (green: goal reached, yellow: close, red: below half of your refresh rate). Tick the changes you want and apply them. Your original settings stay backed up.
+5. **Check by driving** – drive one lap with your original settings and one with Headroom's, so you can feel the difference. Headroom sees by itself when you are in the car.
+6. **Final report** – the finished before and after. Keep Headroom's settings, or go back to your original ones.
 
 <p align="center">
   <img src="docs/images/measuring.png" alt="Measuring: live numbers and a map of where the frame rate dips" width="900"><br>
@@ -82,6 +84,9 @@ Press *Run test measurement*. Headroom opens a small test window and measures it
 - Use the same car, track, weather and start position every time.
 - When the voice says it is finished, leave the session. Headroom restores your settings and shows the results.
 - For each recommended change, keep it or step it back. Headroom then measures the combination.
+- *Thorough* is the maximum: every setting in your iRacing file that Headroom knows, and up to 60 minutes of fine-tuning.
+- Every step in the menu has a speaker button that explains it in a short spoken clip (the clips are fetched on first use).
+- Headroom needs a recent Intel PresentMon (version 2 or newer). If yours is too old, Headroom stops the test, tells you, and lets you resume it after you update PresentMon.
 
 After a test, the result folder (`Documents\Headroom\sessions`) holds an HTML report with graphs and a file called `FOR-CLAUDE.md`. Drag that file into a conversation with Claude, or another assistant, if you want help reading the numbers.
 
